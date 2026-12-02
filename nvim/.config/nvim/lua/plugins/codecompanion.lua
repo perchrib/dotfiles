@@ -1,6 +1,5 @@
 return {
 	"olimorris/codecompanion.nvim",
-	version = "^19.0.0",
 	dependencies = {
 		"nvim-lua/plenary.nvim",
 		"nvim-treesitter/nvim-treesitter",
@@ -13,19 +12,19 @@ return {
 			chat = {
 				adapter = {
 					name = "copilot",
-					model = "claude-haiku-4.5",
+					model = "claude-sonnet-5.5",
 				},
 			},
 			inline = {
 				adapter = {
 					name = "copilot",
-					model = "claude-haiku-4.5",
+					model = "claude-sonnet-5.5",
 				},
 			},
 			cmd = {
 				adapter = {
 					name = "copilot",
-					model = "claude-haiku-4.5",
+					model = "claude-sonnet-5.5",
 				},
 			},
 		},
